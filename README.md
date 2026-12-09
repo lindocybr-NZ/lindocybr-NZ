@@ -1,16 +1,37 @@
-## Hi there 👋
+Hi there
+# Welcome to lindocybr-NZ
 
-<!--
-**lindocybr-NZ/lindocybr-NZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am an IT Support and Cybersecurity professional
+based in New Zealand, developing my skills in
+Security Operations and Cyber Defence.
 
-Here are some ideas to get you started:
+I am currently developing my knowledge in
+Microsoft Security technologies and preparing
+for the Microsoft SC-200 certification.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Interests
+- Microsoft Sentinel (SIEM)
+- Microsoft Defender XDR
+- Kusto Query Language (KQL)
+- Microsoft Entra ID
+- Incident Response
+- Threat Hunting
+- Network Security
+- Python Security Automation
+
+## Certifications
+- CompTIA Security+
+- Diploma in Cybersecurity
+
+## Current Learning
+- Microsoft SC-200
+- Microsoft Sentinel
+- KQL Threat Hunting
+
+## My Projects
+Coming soon: Practical cybersecurity labs,
+security investigations and detection engineering.
+
+## Location
+New Zealand
